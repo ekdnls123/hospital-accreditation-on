@@ -18,6 +18,6 @@
 <rect x="1" y="400" width="1150" height="146" rx="14" fill="#fff" stroke="#8496ac" stroke-dasharray="6 5" stroke-width="1.500"></rect><text x="20" y="432" font-size="20" font-weight="700" fill="#3f5169">만드는 단계</text>
 <g font-size="17" fill="#16263b"><rect x="20" y="450" width="238" height="78" rx="10" fill="#f4f1ea"></rect><text x="38" y="482" font-weight="700" font-size="18">Claude Code</text><text x="38" y="510" fill="#4c5d75">CLAUDE.md, SKILL.md</text>
 <rect x="300" y="450" width="200" height="78" rx="10" fill="#f4f1ea"></rect><text x="318" y="482" font-weight="700" font-size="18">프로젝트 파일</text><text x="318" y="510" fill="#4c5d75">내 컴퓨터</text>
-<rect x="542" y="432" width="268" height="96" rx="10" fill="#f4f1ea"></rect><text x="560" y="466" font-weight="700" font-size="18">GitHub Pages</text><text x="560" y="492" fill="#4c5d75">자동 검사를 통과해야 배포</text><text x="560" y="516" font-weight="600" fill="#a25400">설정 완료, 올리기 전</text></g>
+<rect x="542" y="432" width="268" height="96" rx="10" fill="#f4f1ea"></rect><text x="560" y="466" font-weight="700" font-size="18">GitHub Pages</text><text x="560" y="492" fill="#4c5d75">자동 검사를 통과해야 배포</text><text x="560" y="516" font-weight="600" fill="#0c5f44">배포 완료, 주소로 열림</text></g>
 <g fill="none" stroke="#3f5169" stroke-width="2.200"><path d="M260 489H296" marker-end="url(#b)"></path><path d="M502 489H538" marker-end="url(#b)"></path></g>
 <text x="834" y="480" font-size="17" fill="#3f5169">AI 도구는 만들 때만 씁니다.</text><text x="834" y="506" font-size="17" fill="#3f5169">앱 안에는 생성형 AI가 없습니다.</text></svg>
