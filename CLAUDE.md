@@ -15,7 +15,7 @@
 - 올리기 전 → `.claude/skills/check-deploy/SKILL.md`
 
 ## 폴더
-- `site/index.html` 앱, `site/practice.html` 지어낸 자료가 든 연습판
+- `site/index.html` 앱, `site/practice.html` 지어낸 자료가 든 시연판
 - `검사/check.py` 자동 검사, `.github/workflows/pages.yml` 검사와 배포
 - `자료/` 인증원 자료 링크, 제도 조사, 출처와 저작권
 
